@@ -10,9 +10,9 @@
 | **Project** | Digital Forensics – Semester Project |
 | **GitHub** | [@MuhammadMuneeb898](https://github.com/MuhammadMuneeb898) |
 | **LinkedIn** | [Muhammad Muneeb](https://www.linkedin.com/in/muhammad-muneeb-994612448) |
-| **University** | *(add your university name)* |
-| **Roll No.** | *(add your roll number)* |
-| **Semester** | *(add your semester)* |
+| **University** | KFUEIT (Khawaja Fareed University of Engineering & Information Technology) |
+| **Roll No.** | INFT242101062 |
+| **Semester** | 6th |
 
 ## 📖 About the Project
 
